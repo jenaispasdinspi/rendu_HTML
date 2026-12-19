@@ -1,0 +1,43 @@
+.title{
+    font-size: 4vw;
+    color: rgb(0, 0, 0);    
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 1.5vw;
+    background-color: rgb(36, 170, 231);
+    padding: 1vw;
+    border-radius: 1vw;
+}
+
+.outcome{
+    font-size: 2vw;
+    color: rgb(0, 0, 0);    
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 10vw;
+    border-radius: 1vw;
+    text-align: center;
+}
+
+.fighters{
+    display: flex;
+    justify-content: space-between;
+}
+
+.ranger{
+    width: 25vw;
+    border: 1.5vw;
+    border-style: solid;
+    border-radius: 1vw;
+    border-color: rgb(76, 123, 155);
+    background-color: rgb(177, 208, 230);
+    margin: 2vw;
+}
+
+.accel{
+    width: 25vw;
+    border: 1.5vw;
+    border-style: solid;
+    border-radius: 1vw;
+    border-color: rgb(76, 123, 155);
+    background-color: rgb(177, 208, 230);
+    margin: 2vw;
+}
